@@ -1,0 +1,8 @@
+<div class="history">
+  <h2>Conversion History</h2>
+  <ul>
+    <li *ngFor="let record of history">
+      {{ record.date | date:'short' }}: {{ record.amount }} {{ record.from }} → {{ record.result | number:'1.2-2' }} {{ record.to }}
+    </li>
+  </ul>
+</div>

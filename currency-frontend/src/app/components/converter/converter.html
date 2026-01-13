@@ -1,0 +1,41 @@
+<div class="converter">
+  <h2>Currency Converter</h2>
+  <div class="form-group">
+    <label>From:</label>
+    <select [(ngModel)]="fromCurrency">
+      <option value="" disabled>Select Currency</option>
+      <option *ngFor="let c of currencies" [value]="c.rate">{{ c.rate }}</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label>To:</label>
+    <select [(ngModel)]="toCurrency">
+      <option value="" disabled>Select Currency</option>
+      <option *ngFor="let c of currencies" [value]="c.rate">{{ c.rate }}</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label>Amount:</label>
+    <input type="number" [(ngModel)]="amount" />
+  </div>
+
+  <div class="form-group">
+    <label>Date:</label>
+    <input type="date" [(ngModel)]="date" />
+  </div>
+
+  <button (click)="convert()" [disabled]="isLoading">
+  {{ isLoading ? 'Converting...' : 'Convert' }}
+</button>
+
+<div *ngIf="result !== null">
+  <h3>Result: {{ result }}</h3>
+</div>
+
+
+  <div class="result">
+    <strong>Result:</strong> {{ result | number:'1.2-2' }}
+  </div>
+</div>

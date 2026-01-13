@@ -1,0 +1,101 @@
+/* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
+
+
+/* General Reset & Body Styling */
+body, html {
+  height: 100%;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #1e1e2f; /* Dark background */
+  color: #f0f0f0;
+}
+
+/* App container */
+.app {
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Heading Styling */
+.app h1 {
+  text-align: center;         /* Center horizontally */
+  color: #fff;                /* White color */
+  font-size: 2.5rem;          /* Font size */
+  font-weight: bold;          /* Bold text */
+  margin: 50px auto;          /* Space above & below heading */
+  font-family: 'Arial', sans-serif; /* Optional font */
+}
+
+/* Row and Layout */
+.row {
+  display: flex;
+  flex-wrap: wrap;            /* Allows wrapping on small screens */
+  justify-content: center;    /* Center row horizontally */
+  align-items: flex-start;
+  gap: 30px;                  /* Gap between columns */
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.layout {
+  display: flex;
+  flex-wrap: wrap;            /* Wrap columns on smaller screens */
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  min-height: 100vh;
+  background-color: #1e1e2f;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Columns */
+.col {
+  flex: 1 1 400px;            /* Grow, shrink, base width 400px */
+  max-width: 400px;
+  display: flex;
+  justify-content: center;     /* Content horizontally center */
+  align-items: center;         /* Content vertically center */
+  box-sizing: border-box;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1024px) {
+  .app h1 {
+    font-size: 2.2rem;
+    margin: 40px auto;
+  }
+  .col {
+    max-width: 350px;
+  }
+}
+
+@media (max-width: 768px) {
+  .row, .layout {
+    flex-direction: column;   /* Stack columns vertically */
+    gap: 20px;
+  }
+  .col {
+    max-width: 90%;           /* Take most of screen width */
+    margin: 0 auto;
+  }
+  .app h1 {
+    font-size: 2rem;
+    margin: 30px auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .app h1 {
+    font-size: 1.8rem;
+    margin: 20px auto;
+  }
+  .col {
+    max-width: 100%;
+    padding: 0 10px;
+  }
+}
+
+

@@ -1,0 +1,101 @@
+/* Converter Box */
+.converter {
+  border: 1px solid #444;
+  padding: 20px;
+  width: 350px;              /* Default width for desktop */
+  border-radius: 10px;
+  background-color: #2a2a3d;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+  box-sizing: border-box;
+  margin: 0 auto;            /* Center horizontally */
+}
+
+/* Form Groups */
+.converter .form-group {
+  margin-bottom: 12px;
+}
+
+/* Labels */
+.converter label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+  color: #f0f0f0;
+}
+
+/* Inputs, selects, buttons */
+.converter input,
+.converter select,
+.converter button {
+  width: 100%;
+  padding: 6px 10px;
+  border-radius: 5px;
+  border: 1px solid #555;
+  background-color: #3b3b50;
+  color: #f0f0f0;
+  box-sizing: border-box;
+}
+
+/* Button hover */
+.converter button {
+  cursor: pointer;
+  background-color: #5a9df9;
+  border: none;
+  transition: 0.3s;
+}
+
+.converter button:hover {
+  background-color: #3b7ddb;
+}
+
+/* Loading and Result */
+.converter .loading {
+  margin-top: 10px;
+  color: #f0f0f0;
+}
+
+.converter .result {
+  margin-top: 10px;
+  font-size: 1.2em;
+  color: #4ce78c;
+}
+
+/* Responsive Adjustments */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .converter {
+    width: 300px;
+    padding: 18px;
+  }
+  .converter .result {
+    font-size: 1.1em;
+  }
+}
+
+/* Small Tablets / Large Phones */
+@media (max-width: 768px) {
+  .converter {
+    width: 90%;              /* Almost full width */
+    padding: 15px;
+  }
+  .converter .result {
+    font-size: 1em;
+  }
+}
+
+/* Mobile Phones */
+@media (max-width: 480px) {
+  .converter {
+    width: 100%;             /* Full width minus padding */
+    padding: 12px;
+  }
+  .converter input,
+  .converter select,
+  .converter button {
+    padding: 8px;
+  }
+  .converter .result {
+    font-size: 0.95em;
+  }
+}
