@@ -7,7 +7,7 @@ import { Observable } from 'rxjs';
   providedIn: 'root'
 })
 export class CurrencyService {
-  private apiUrl = 'http://localhost:3001/currency'; // 👈 NestJS backend URL
+  private apiUrl = 'https://YOUR-BACKEND.onrender.com/currency'; // 👈 NestJS backend URL
   private historyKey = 'currency_history';
 
   constructor(private http: HttpClient) {}
